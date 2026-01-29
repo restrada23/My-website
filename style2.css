@@ -1,0 +1,46 @@
+/* Set background image of the school */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  /* replace `school.jpg` with the actual file name of your image */
+  background-image: url(https://tse1.mm.bing.net/th/id/OIP.qoE53422SmGisIlB9_NhAAHaEK?cb=defcache2defcache=1&rs=1&pid=ImgDetMain&o=7&rm=3);
+  /* get background image from a url */
+
+   background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Title styling */
+h1 {
+  text-align: center;
+  color: white;       /* change this color if you want */
+  margin-top: 40px;
+  text-shadow: 2px 2px 4px black;
+}
+
+/* Center the table */
+table {
+  margin: 40px auto;
+  background-color: yellow;   /* table background color */
+  border-collapse: collapse;
+  min-width: 400px;
+}
+
+/* Borders for table, header, and data cells */
+table, th, td {
+  border: 1px solid black;
+}
+
+/* Table header styling */
+th {
+  padding: 10px;
+  background-color: #f2c94c;
+}
+
+/* Table cell styling */
+td {
+  padding: 8px 12px;
+  text-align: left;
+}
